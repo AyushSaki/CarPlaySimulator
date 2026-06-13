@@ -1,0 +1,18 @@
+.DS_Store
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Xcode
+DerivedData/
+.build/
+*.xcuserstate
+xcuserdata/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
